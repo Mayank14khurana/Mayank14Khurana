@@ -1,7 +1,8 @@
-
 # Hi there, I'm Mayank Khurana! 👋
 
 I'm a **Final-Year B.Tech Information Technology student at IIIT Una**, passionate about building scalable full-stack applications and solving challenging problems.
+
+🌐 **Portfolio:** [Visit My Portfolio](https://portfolio-rho-seven-shw9q73p0x.vercel.app/)
 
 - 🎓 **Education:** B.Tech IT at IIIT Una (CGPA: 8.48)
 - 💻 **Focus:** Full Stack Development, Data Structures & Algorithms
@@ -16,7 +17,7 @@ I'm a **Final-Year B.Tech Information Technology student at IIIT Una**, passiona
 | **Languages** | C++, C, JavaScript |
 | **Frontend** | React.js, HTML, CSS, Redux Toolkit |
 | **Backend** | Node.js, Express.js, REST APIs, JWT |
-| **Databases** | MongoDB, Mongoose, MySQL|
+| **Databases** | MongoDB, Mongoose, MySQL |
 | **Tools & Technologies** | Git, GitHub, Linux, Postman |
 | **Currently Learning** | Next.js |
 
@@ -67,12 +68,14 @@ I'm a **Final-Year B.Tech Information Technology student at IIIT Una**, passiona
 ## 🏆 Achievements
 
 - **Data Structures & Algorithms:** Solved 750+ problems on LeetCode.
-- **Flipkart GRID:** Reached Semi-Finale round of Flipkart GRID 8.0.
+- **Flipkart GRiD:** Reached Semi-Finalist round of Flipkart GRiD 8.0.
 - **AlgoUniversity Technology Fellowship:** Earned a Stage-I certificate, ranking in the top 20%.
 
 ---
 
 ## 🔗 Connect With Me
 
+- 🌐 **Portfolio:** [Mayank Khurana](https://portfolio-rho-seven-shw9q73p0x.vercel.app/)
 - **GitHub:** [Mayank14khurana](https://github.com/Mayank14khurana)
 - **LinkedIn:** [Mayank Khurana](https://linkedin.com/in/mayank-khurana-2027l)
+- **Email:** mayankkhurana192@gmail.com
