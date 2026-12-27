@@ -67,7 +67,7 @@ I'm a **Final-Year B.Tech Information Technology student at IIIT Una**, passiona
 
 ## 🏆 Achievements
 
-- **Data Structures & Algorithms:** Solved 750+ problems on LeetCode.
+- **Data Structures & Algorithms:** Solved 800+ problems on LeetCode.
 - **Flipkart GRiD:** Reached Semi-Finalist round of Flipkart GRiD 8.0.
 - **AlgoUniversity Technology Fellowship:** Earned a Stage-I certificate, ranking in the top 20%.
 
